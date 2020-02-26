@@ -1,4 +1,4 @@
-# Backend technology comparison
+# Backend technologies comparison
 
 What is the most appropriate programming language for this project backend application ?
 
