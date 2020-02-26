@@ -1,8 +1,8 @@
-# Glossary
+# Glossary
 
 This page defines the meaning of several words or terms in order to understand each other when using them.
 
-## Sample
+## Sample
 
 A sample is an audio file that can be used in a sound ; it shouldn't be « useful » alone. This project is a samples market.
 
