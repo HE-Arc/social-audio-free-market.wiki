@@ -11,5 +11,6 @@
 ## 17.02.2020 - 19.02.2020
 
 * Features listing (brainstorming)
-* Mocks-up
 * Backend and frontend technologies research
+* State of the Art
+* Mocks-up
