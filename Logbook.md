@@ -3,6 +3,9 @@
 ## 21.02.2020 - 26.02.2020
 
 * VueJS tutorial (on YouTube)
+* Wiki reorganisation
+* Project specifications
+* Technologies choice
 
 ## 20.02.2020
 
