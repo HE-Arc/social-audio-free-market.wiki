@@ -14,6 +14,7 @@
 * Users database model
 * Per-user profile page
 * Upload samples
+* Automatically deduce sample properties when uploaded (tone, BPM, duration, ...)
 * Organise ones samples
 * Follow other users
 
