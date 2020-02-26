@@ -3,7 +3,6 @@
 ## Main specifications
 
 * Samples database model
-* Users database model
 * Samples search form
 * Samples search in the database
 * Samples search results page (based on search criteria + samples popularity)
@@ -12,9 +11,11 @@
     * Like
     * Comment
     * Share
+* Users database model
 * Per-user profile page
 * Upload samples
 * Organise ones samples
+* Follow other users
 
 ## Secondary specifications
 
