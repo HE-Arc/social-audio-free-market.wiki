@@ -1,4 +1,4 @@
-# Features
+# Features (Brainstorming)
 
 By sound we mean a file that is uploaded by a specific user, and that then can be found via the search and downloaded. First, a sound file is an audio file that can be played (mp3, wav, mid, ...) ; it is still to be decided if other types of file could be uploaded, like some specific music application files format (Logic Pro logicx extension e.g.).
 
