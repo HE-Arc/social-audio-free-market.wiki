@@ -2,7 +2,7 @@
 
 ## Backend
 
-REST API with [Django](https://www.djangoproject.com/).
+REST API with [Django](https://www.djangoproject.com/) or [GraphQL](https://www.howtographql.com/) API (with Django).
 
 ## Frontend
 
