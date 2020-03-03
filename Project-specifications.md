@@ -46,6 +46,7 @@
 ### Social
 
 * Follow other users
+* Activity thread
 * Notifications based on followed users activity
 
 ### Common Creation
