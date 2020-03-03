@@ -1,5 +1,11 @@
 # Logbook
 
+## 03.03.2020
+
+* Focus on the state of the art
+    * Audio markets
+    * Collaborative Audio Creation
+
 ## 21.02.2020 - 26.02.2020
 
 * VueJS tutorial (on YouTube)
