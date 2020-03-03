@@ -5,6 +5,7 @@
 * Focus on the state of the art
     * Audio markets
     * Collaborative Audio Creation
+* Project specifications updated
 
 ## 21.02.2020 - 26.02.2020
 
