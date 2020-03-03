@@ -31,7 +31,7 @@
 
 ## Secondary specifications
 
-### Market
+### Market
 
 * Recent audio samples
 * Most popular audio samples
