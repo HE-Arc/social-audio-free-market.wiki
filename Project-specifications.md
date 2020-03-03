@@ -2,24 +2,52 @@
 
 ## Main specifications
 
-* Samples database model
-* Samples search form
-* Samples search in the database
-* Samples search results page (based on search criteria + samples popularity)
-* Detailed page per sample (improved SEO)
-* React to samples:
+### Market
+
+* Database model for the audio samples
+* Audio samples search form
+* Audio samples search in the database
+* Audio samples search results
+* Unique detailed page for every audio sample
+* On place audio sample listening
+* Download audio sample
+
+### User
+
+* Database model for the users
+* Upload an audio sample (automatically deduce information)
+* User profile
+
+### Social
+
+* React to audio samples (on the detailed page)
     * Like
     * Comment
     * Share
-* Users database model
-* Per-user profile page
-* Upload samples
-* Automatically deduce sample properties when uploaded (tone, BPM, duration, ...)
-* Organise ones samples
-* Follow other users
+
+### Common Creation
+
+* TO BE DEFINED
 
 ## Secondary specifications
 
-* Samples licence
-* Propose sample revision (fork ?)
-* PWA
+### Market
+
+* Recent audio samples
+* Most popular audio samples
+* Highlight audio samples
+* Inspiration helper
+
+### User
+
+* Upload multiple audio samples at once
+* Customise ones profile (highlight audio samples, packs, ...)
+
+### Social
+
+* Follow other users
+* Notifications based on followed users activity
+
+### Common Creation
+
+* TO BE DEFINED
