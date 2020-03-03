@@ -10,6 +10,7 @@ By sound we mean a file that is uploaded by a specific user, and that then can b
     * Tags
     * Sound properties (file extension, duration, instrument, BPM, tone, ...)
     * Intervals
+* Dynamic search
 * Results listing (based on search + popularity)
 * Results « on place » listening
 * Download
@@ -22,7 +23,7 @@ By sound we mean a file that is uploaded by a specific user, and that then can b
 * Organise sounds presentation (folders, pinned sounds, sounds packs, ...) via Drag & Drop
 * Synced folder on computer
 
-## Social network
+## Social
 
 * Edit oneself description (text, profile picture, contact information, location, job, ...)
 * Automatic information (number of uploaded/downloaded sounds, followers, following, liked sounds, last activity, ...)
@@ -37,7 +38,11 @@ By sound we mean a file that is uploaded by a specific user, and that then can b
     * Likes
     * Reposts
     * Comments
-* Direct messages ?
+
+## Common Creation
+
+* Audio sample created with/used by (« fork visualisation »)
+* Collaborative projects (clone project, pull request)
 
 ## Link with other web apps
 
