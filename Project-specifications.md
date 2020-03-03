@@ -2,7 +2,7 @@
 
 ## Main specifications
 
-### Market
+### Market
 
 * Database model for the audio samples
 * Audio samples search form
@@ -25,7 +25,7 @@
     * Comment
     * Share
 
-### Common Creation
+### Common Creation
 
 * TO BE DEFINED
 
@@ -48,6 +48,6 @@
 * Follow other users
 * Notifications based on followed users activity
 
-### Common Creation
+### Common Creation
 
 * TO BE DEFINED
