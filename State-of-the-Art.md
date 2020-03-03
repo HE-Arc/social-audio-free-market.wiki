@@ -1,5 +1,11 @@
 # State of the Art
 
+## Sound Market
+
+- [Splice](https://splice.com/)
+- [Sample Focus](https://samplefocus.com/)
+- [Samplemarket](https://samplemarket.co.uk/)
+
 ## API
 
 - [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
@@ -15,11 +21,6 @@
 - [Web Audio Demo](https://webaudiodemos.appspot.com/)
 - [Web Audio API - Samples](https://webaudioapi.com/samples/)
 - [Audio Crawl](https://www.audiocrawl.io/#)
-
-## Sound Market
-
-- [Splice](https://splice.com/)
-- [Sample Focus](https://samplefocus.com/)
 
 ## Effects
 
