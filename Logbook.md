@@ -1,5 +1,9 @@
 # Logbook
 
+## 09.03.2020
+
+* Specifications
+
 ## 05.03.2020
 
 * State of the art (collaborative creation)
