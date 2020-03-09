@@ -1,5 +1,9 @@
 # Logbook
 
+## 05.03.2020
+
+* State of the art (collaborative creation)
+
 ## 03.03.2020
 
 * Focus on the state of the art
