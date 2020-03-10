@@ -5,7 +5,7 @@
 * Tasks list
 * Mockups
 * Research for « audio properties automatic detection » in python
-* [Nuxt tutorial](https://nuxtjs.org/guide/installation)
+* [Nuxt.js tutorial](https://nuxtjs.org/guide/installation)
 * [App tutorial based on Django Rest Framework with Nuxt.js](https://www.digitalocean.com/community/tutorials/how-to-build-a-universal-application-with-nuxt-js-and-django)
 
 ## 09.03.2020
