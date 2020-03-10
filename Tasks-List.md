@@ -26,6 +26,7 @@
 
 ## User profile
 
+- [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
 - [ ] Display user samples (order by popularity, date)
 - [ ] Follow user (if not oneself)
@@ -35,6 +36,7 @@
 
 ## Social thread
 
+- [ ] Social thread database model
 - [ ] New sample uploaded (with on place listening, download, link to detailed page)
 - [ ] Text message (rich text)
 - [ ] Mentions (@username)
