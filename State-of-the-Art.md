@@ -19,6 +19,11 @@
 - [Blend](https://blend.io/)
 - [Kompoz](https://www.kompoz.com/music/home)
 
+## Python audio properties detection
+
+- [Tone](https://medium.com/@anht_59851/tone-frequency-detection-from-an-audio-file-by-python-44d673f2e26b)
+- [BPM](https://github.com/scaperot/the-BPM-detector-python/blob/master/bpm_detection/bpm_detection.py)
+
 ## Old
 
 Below are some old references dated from when this project was not really defined yet.
