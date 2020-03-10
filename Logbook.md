@@ -1,12 +1,18 @@
 # Logbook
 
+## 10.03.2020
+
+* 
+
 ## 09.03.2020
 
-* Specifications
+* Updated features
 
 ## 05.03.2020
 
-* State of the art (collaborative creation)
+* Focus on collaborative creation websites :
+    * [Blend](https://blend.io/)
+    * [Kompoz](https://www.kompoz.com/music/home)
 
 ## 03.03.2020
 
