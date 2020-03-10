@@ -9,7 +9,6 @@
 - [ ] On place listening
 - [ ] Download modal (license information, file properties)
 - [ ] More sample information modal + link to sample detailed page
-- [ ] Favourite (« wishlist »)
 
 ## Sample detailed page
 
@@ -18,7 +17,9 @@
 - [ ] Listening
 - [ ] Download
 - [ ] Comments (reddit-like, can only comment if logged in, author is highlighted)
+- [ ] Samples relations database model
 - [ ] Using samples and used by samples
+- [ ] Define this sample used by (if logged in and with at least one sample)
 
 ## Upload
 
@@ -34,6 +35,8 @@
 - [ ] Edit ones information (edit icon + modal)
 - [ ] Remove ones profile (ask to keep uploaded samples -> unlinked author)
 - [ ] Tabs for samples and social thread
+- [ ] Display liked samples
+- [ ] Display followers/following
 
 ## Social thread
 
