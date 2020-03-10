@@ -20,4 +20,5 @@
 
 ## Upload
 
-- [ ] 
+- [ ] Upload form (audio file drag & drop, size limit, name, description, tags)
+- [ ] Audio properties automatic detection (duration, tone, bpm)
