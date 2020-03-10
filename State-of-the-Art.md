@@ -11,7 +11,7 @@
 - [Looperman](https://www.looperman.com/)
 - [SampleSwap](https://sampleswap.org/index.php)
 - [SoundPacks](https://soundpacks.com/)
-- [ccMixter (beta)](http://beta.ccmixter.org/)
+- [ccMixter (beta)](http://beta.ccmixter.org/stems)
 - [ccMixter (dig)](http://dig.ccmixter.org/)
 
 ## Collaborative Audio Creation
