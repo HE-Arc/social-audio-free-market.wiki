@@ -9,6 +9,7 @@
 - [ ] On place listening
 - [ ] Download modal (license information, file properties)
 - [ ] More sample information modal + link to sample detailed page
+- [ ] Favourite (« wishlist »)
 
 ## Sample detailed page
 
@@ -22,3 +23,23 @@
 
 - [ ] Upload form (audio file drag & drop, size limit, name, description, tags)
 - [ ] Audio properties automatic detection (duration, tone, bpm)
+
+## User profile
+
+- [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
+- [ ] Display user samples (order by popularity, date)
+- [ ] Follow user (if not oneself)
+- [ ] Edit ones information (edit icon + modal)
+- [ ] Remove ones profile (ask to keep uploaded samples -> unlinked author)
+- [ ] Tabs for samples and social thread
+
+## Social thread
+
+- [ ] New sample uploaded (with on place listening, download, link to detailed page)
+- [ ] Text message (rich text)
+- [ ] Mentions (@username)
+
+## Privacy
+
+- [ ] Report spam
+- [ ] Report wrong audio rights
