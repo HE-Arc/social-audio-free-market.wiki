@@ -31,6 +31,7 @@
 - [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
 - [ ] Display user samples (order by popularity, date)
+- [ ] Edit highlighted samples
 - [ ] Follow user (if not oneself)
 - [ ] Edit ones information (edit icon + modal)
 - [ ] Remove ones profile (ask to keep uploaded samples -> unlinked author)
