@@ -5,6 +5,7 @@
 * Tasks list
 * Mockups
 * Research for « audio properties automatic detection » in python
+* [Nuxt tutorial](https://nuxtjs.org/guide/installation)
 
 ## 09.03.2020
 
