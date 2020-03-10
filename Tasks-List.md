@@ -17,3 +17,7 @@
 - [ ] Listening
 - [ ] Download
 - [ ] Comments (reddit-like, can only comment if logged in, author is highlighted)
+
+## Upload
+
+- [ ] 
