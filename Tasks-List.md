@@ -12,4 +12,8 @@
 
 ## Sample detailed page
 
-- [ ] 
+- [ ] Display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
+- [ ] Display sample author information (name, profile picture, number of followers, link to author page)
+- [ ] Listening
+- [ ] Download
+- [ ] Comments (reddit-like, can only comment if logged in, author is highlighted)
