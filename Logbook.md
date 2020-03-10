@@ -2,7 +2,9 @@
 
 ## 10.03.2020
 
-* 
+* Tasks list
+* Mockups
+* Research for « audio properties automatic detection » in python
 
 ## 09.03.2020
 
@@ -37,4 +39,4 @@
 * Features listing (brainstorming)
 * Backend and frontend technologies research
 * State of the Art
-* Mocks-up
+* Mockups
