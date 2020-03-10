@@ -18,6 +18,7 @@
 - [ ] Listening
 - [ ] Download
 - [ ] Comments (reddit-like, can only comment if logged in, author is highlighted)
+- [ ] Using samples and used by samples
 
 ## Upload
 
