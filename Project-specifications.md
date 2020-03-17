@@ -4,30 +4,31 @@
 
 ### Market
 
-* Database model for the audio samples
-* Audio samples search form
-* Audio samples search in the database
-* Audio samples search results
-* Unique detailed page for every audio sample
-* On place audio sample listening
-* Download audio sample
+* Quick search (one input)
+* Advanced search (filters and orders)
+* Search results
+* On place sample listening
+* Download sample
+* Detailed page per sample
+
+### Sample
+
+* Upload a sample
+* Automatically deduce sample properties
+* Sample created with/used by
 
 ### User
 
-* Database model for the users
-* Upload an audio sample (automatically deduce information)
-* User profile
+* Profile page
 
 ### Social
 
-* React to audio samples (on the detailed page)
-    * Like
-    * Comment
-    * Share
+* Like a sample
+* Comment a sample
 
-### Common Creation
+### Gamification
 
-* TO BE DEFINED
+* Participation score
 
 ## Secondary specifications
 
@@ -38,10 +39,14 @@
 * Highlight audio samples
 * Inspiration helper
 
+### Sample
+
+* Upload multiple samples at once
+* Synced folder on computer
+
 ### User
 
-* Upload multiple audio samples at once
-* Customise ones profile (highlight audio samples, packs, ...)
+* Customise profile (highlight samples, packs, ...)
 
 ### Social
 
@@ -49,6 +54,6 @@
 * Activity thread
 * Notifications based on followed users activity
 
-### Common Creation
+### Gamification
 
-* TO BE DEFINED
+* Awards based on a user's score (better visibility, highlight, ...)
