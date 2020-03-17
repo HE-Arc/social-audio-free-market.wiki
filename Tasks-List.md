@@ -9,7 +9,12 @@
 - [ ] Display search results
 - [ ] On place listening (one audio player per sample ; not a unique audio player for the whole app)
 - [ ] Download sample
-- [ ] Detailed sample page (sample information, author, on place listening, download, fork section, comments section)
+- [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
+- [ ] Detailed sample page :: display sample author information (name, profile picture, number of followers, link to author page)
+- [ ] Detailed sample page : on place listening
+- [ ] Detailed sample page : download
+- [ ] Detailed sample page : fork section
+- [ ] Detailed sample page : comments section
 
 ## Sample
 
@@ -21,17 +26,6 @@
 - [ ] Fork database model
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
-
-## Sample detailed page
-
-- [ ] Display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
-- [ ] Display sample author information (name, profile picture, number of followers, link to author page)
-- [ ] Listening
-- [ ] Download
-- [ ] Comments (reddit-like, can only comment if logged in, author is highlighted)
-- [ ] Samples relations database model
-- [ ] Using samples and used by samples
-- [ ] Define this sample used by (if logged in and with at least one sample)
 
 ## Upload
 
