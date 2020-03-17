@@ -2,6 +2,10 @@
 
 ## 16.03.2020
 
+* Updated project specifications
+
+## 16.03.2020
+
 * Learning Nuxt.js by developing a [personal project](https://github.com/qtipee/s-pwa)
 
 ## 10.03.2020
