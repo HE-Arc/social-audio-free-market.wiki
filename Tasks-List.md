@@ -10,7 +10,7 @@
 - [ ] On place listening (one audio player per sample ; not a unique audio player for the whole app)
 - [ ] Download sample
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
-- [ ] Detailed sample page :: display sample author information (name, profile picture, number of followers, link to author page)
+- [ ] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
 - [ ] Detailed sample page : on place listening
 - [ ] Detailed sample page : download
 - [ ] Detailed sample page : fork section
