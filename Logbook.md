@@ -3,6 +3,7 @@
 ## 17.03.2020
 
 * Updated project specifications
+* Updated project tasks list
 
 ## 16.03.2020
 
