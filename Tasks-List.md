@@ -2,6 +2,7 @@
 
 ## Market
 
+- [ ] Quick search (form)
 - [ ] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
 - [ ] Advanced search (form)
 - [ ] Advanced search (database request with specific parameters + order by)
