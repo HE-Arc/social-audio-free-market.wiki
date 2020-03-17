@@ -34,9 +34,9 @@
 
 ### Market
 
-* Recent audio samples
-* Most popular audio samples
-* Highlight audio samples
+* Recent samples
+* Most popular samples
+* Highlight samples
 * Inspiration helper
 
 ### Sample
