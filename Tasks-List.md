@@ -19,7 +19,7 @@
 ## Sample
 
 - [ ] Sample database model
-- [ ] Upload sample form (with drag & drop)
+- [ ] Upload sample form (file drag & drop, name, description, tags)
 - [ ] Automatically deduce uploaded sample duration
 - [ ] Automatically deduce uploaded sample tone
 - [ ] Automatically deduce uploaded sample BPM
@@ -27,16 +27,12 @@
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
 
-## Upload
-
-- [ ] Upload form (audio file drag & drop, size limit, name, description, tags)
-- [ ] Audio properties automatic detection (duration, tone, bpm)
-
-## User profile
+## User
 
 - [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
 - [ ] Display user samples (order by popularity, date)
+
 - [ ] Edit highlighted samples
 - [ ] Follow user (if not oneself)
 - [ ] Edit ones information (edit icon + modal)
@@ -45,14 +41,13 @@
 - [ ] Display liked samples
 - [ ] Display followers/following
 
-## Social thread
+## Social
 
-- [ ] Social thread database model
-- [ ] New sample uploaded (with on place listening, download, link to detailed page)
-- [ ] Text message (rich text)
-- [ ] Mentions (@username)
+- [ ] Likes database model
+- [ ] Like a sample
+- [ ] Comments database model
+- [ ] Comment a sample
 
-## Privacy
+## Gamification
 
-- [ ] Report spam
-- [ ] Report wrong audio rights
+- [ ] Participation score
