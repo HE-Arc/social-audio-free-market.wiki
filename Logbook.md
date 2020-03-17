@@ -4,6 +4,7 @@
 
 * Updated project specifications
 * Updated project tasks list
+* Researches on the usage of « Likes » in the social media
 
 ## 16.03.2020
 
