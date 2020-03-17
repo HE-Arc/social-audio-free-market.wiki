@@ -2,13 +2,24 @@
 
 ## Market
 
-- [ ] Sample database model
 - [ ] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
+- [ ] Advanced search (form)
 - [ ] Advanced search (database request with specific parameters + order by)
 - [ ] Display search results
-- [ ] On place listening
-- [ ] Download modal (license information, file properties)
-- [ ] More sample information modal + link to sample detailed page
+- [ ] On place listening (one audio player per sample ; not a unique audio player for the whole app)
+- [ ] Download sample
+- [ ] Detailed sample page (sample information, author, on place listening, download, fork section, comments section)
+
+## Sample
+
+- [ ] Sample database model
+- [ ] Upload sample form (with drag & drop)
+- [ ] Automatically deduce uploaded sample duration
+- [ ] Automatically deduce uploaded sample tone
+- [ ] Automatically deduce uploaded sample BPM
+- [ ] Fork database model
+- [ ] Fork : sample created with
+- [ ] Fork : sample used by
 
 ## Sample detailed page
 
