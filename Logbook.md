@@ -1,5 +1,9 @@
 # Logbook
 
+## 18.03.2020 - 21.03.2020
+
+* Learning Nuxt.js by developing a [personal project](https://github.com/qtipee/s-pwa)
+
 ## 17.03.2020
 
 * Updated project specifications
