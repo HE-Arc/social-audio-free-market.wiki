@@ -24,6 +24,8 @@
 - [ ] Automatically deduce uploaded sample tone
 - [ ] Automatically deduce uploaded sample BPM
 - [ ] Fork database model
+- [ ] Fork : save user downloaded samples
+- [ ] Fork : ask user when uploading a sample (based on user downloaded samples)
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
 
@@ -31,13 +33,7 @@
 
 - [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
-- [ ] Display user samples (order by popularity, date)
-
-- [ ] Edit highlighted samples
-- [ ] Follow user (if not oneself)
-- [ ] Edit ones information (edit icon + modal)
-- [ ] Remove ones profile (ask to keep uploaded samples -> unlinked author)
-- [ ] Tabs for samples and social thread
+- [ ] Display user samples
 - [ ] Display liked samples
 - [ ] Display followers/following
 
