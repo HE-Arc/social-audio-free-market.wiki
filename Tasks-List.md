@@ -44,4 +44,7 @@
 
 ## Gamification
 
-- [ ] Participation score
+- [ ] Participation score (add field in user database schema)
+- [ ] Participation score display (to define, maybe a league system)
+- [ ] Define how to grant points to users (upload sample, use fork, users feedback, etc)
+- [ ] Add the participation score in the samples searches (better visibility based on the participation score)
