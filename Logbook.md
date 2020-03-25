@@ -4,6 +4,7 @@
 
 * Updated Glossary
 * Updated Tasks list
+* Planning
 
 ## 18.03.2020 - 21.03.2020
 
