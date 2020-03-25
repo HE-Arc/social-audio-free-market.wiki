@@ -1,5 +1,10 @@
 # Logbook
 
+## 25.03.2020
+
+* Updated Glossary
+* Updated Tasks list
+
 ## 18.03.2020 - 21.03.2020
 
 * Learning Nuxt.js by developing a [personal project](https://github.com/qtipee/s-pwa)
