@@ -34,8 +34,6 @@
 - [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
 - [ ] Display user samples
-- [ ] Display liked samples
-- [ ] Display followers/following
 
 ## Social
 
