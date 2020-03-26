@@ -1,5 +1,9 @@
 # Logbook
 
+## 26.03.2020
+
+* Researches on application testing
+
 ## 25.03.2020
 
 * Updated Glossary
