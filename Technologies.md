@@ -21,6 +21,6 @@ The advantage of Nuxt.js is that the SEO is improved « due to the fact that ful
 
 * CI with [Nuxt.js deployment commands](https://nuxtjs.org/guide/commands/) ; a list of commands to build the application and the assets, to start a production server and to generate the routes.
 * Unit & Regression Tests with [Nuxt.js development tools](https://nuxtjs.org/guide/development-tools/).
-* Application performance & good practices with [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/).
+* Application performances & good practices with [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/).
 * Simulate user navigation with [Cypress.io](https://www.cypress.io/) (can also do unit tests).
 * Ask real users to test the application and to give some feedback ; their feedback should be documented.
