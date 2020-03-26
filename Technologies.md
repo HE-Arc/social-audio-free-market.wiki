@@ -15,8 +15,12 @@ The advantage of Nuxt.js is that the SEO is improved « due to the fact that ful
 ### Backend
 
 * CI : Github actions Django module ; it basically installs the dependencies - from requirements.txt - and then runs all the available tests. Based on [this tutorial](https://medium.com/@_gabiCavalcante/python-django-and-github-ci-cd-65f9eae7e6fa), a code analysis - linting - should be done before running the tests. [Here](https://github.com/HE-Arc/Technocrarc/blob/add-ci/.github/workflows/master.yml) is an example from another Django project.
-* Unit Tests & Regression Tests : test the new features with unit tests and make sure the previous features are not impacted with the [Testing in Django](https://docs.djangoproject.com/en/3.0/topics/testing/).
+* Unit & Regression Tests : test the new features with unit tests and make sure the previous features are not impacted with the [Testing in Django](https://docs.djangoproject.com/en/3.0/topics/testing/).
 
 ### Frontend
 
-CI with [Cypress](https://www.cypress.io/).
+* CI with [Nuxt.js deployment commands](https://nuxtjs.org/guide/commands/) ; a list of commands to build the application and the assets, to start a production server and to generate the routes.
+* Unit & Regression Tests with [Nuxt.js development tools](https://nuxtjs.org/guide/development-tools/).
+* Application performance & good practices with [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/).
+* Simulate user navigation with [Cypress.io](https://www.cypress.io/) (can also do unit tests).
+* Ask real users to test the application and to give some feedback ; their feedback should be documented.
