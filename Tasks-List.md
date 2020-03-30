@@ -79,10 +79,10 @@
 - [ ] « User Upgraded » application user test
 - [ ] Test social features with unit tests
 - [ ] Improve social features based on Google Lighthouse audits
-- [ ] social features user test
+- [ ] Social features user test
 - [ ] Test gamification features with unit tests
 - [ ] Improve gamification features based on Google Lighthouse audits
-- [ ] gamification features user test
+- [ ] Gamification features user test
 - [ ] Overall testing
 - [ ] Overall Google Lighthouse audits
 
