@@ -1,5 +1,9 @@
 # Logbook
 
+## 30.03.2020
+
+* Added « Testing » and « Deploy » sections in tasks list
+
 ## 26.03.2020
 
 * Researches on [application testing](https://github.com/HE-Arc/social-audio-free-market/wiki/Technologies)
