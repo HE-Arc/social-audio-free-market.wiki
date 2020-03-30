@@ -2,8 +2,8 @@
 
 ## Some Definitions
 
-* Layout : all the page sections are displayed, but some may be empty or contain fake data.
-* Upgrade : improvement of an existing feature or development of a layout empty section.
+* **Layout** : all the page sections are displayed, but some may be empty or contain fake data.
+* **Upgrade** : improvement of an existing feature or development of a layout empty section.
 
 ## MVP (Minimum Viable Product)
 
