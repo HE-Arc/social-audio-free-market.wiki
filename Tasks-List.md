@@ -65,30 +65,27 @@
 ### Frontend
 
 - [ ] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
-
 - [ ] Test MVP application with unit tests
 - [ ] Improve MVP application based on Google Lighthouse audits
 - [ ] MVP application user test
-
 - [ ] Test « Market Upgraded » application with unit tests
 - [ ] Improve « Market Upgraded » application based on Google Lighthouse audits
 - [ ] « Market Upgraded » application user test
-
 - [ ] Test « Sample Upgraded » application with unit tests
 - [ ] Improve « Sample Upgraded » application based on Google Lighthouse audits
 - [ ] « Sample Upgraded » application user test
-
 - [ ] Test « User Upgraded » application with unit tests
 - [ ] Improve « User Upgraded » application based on Google Lighthouse audits
 - [ ] « User Upgraded » application user test
-
 - [ ] Test social features with unit tests
 - [ ] Improve social features based on Google Lighthouse audits
 - [ ] social features user test
-
 - [ ] Test gamification features with unit tests
 - [ ] Improve gamification features based on Google Lighthouse audits
 - [ ] gamification features user test
-
 - [ ] Overall testing
 - [ ] Overall Google Lighthouse audits
+
+## Deploy
+
+- [ ] Setup automatic deployment (TODO)
