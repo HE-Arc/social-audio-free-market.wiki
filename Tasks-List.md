@@ -48,3 +48,47 @@
 - [ ] Participation score display (to define, maybe a league system)
 - [ ] Define how to grant points to users (upload sample, use fork, users feedback, etc)
 - [ ] Add the participation score in the samples searches (better visibility based on the participation score)
+
+## Testing
+
+### Backend
+
+- [ ] Setup CI (Django Github actions)
+- [ ] Test MVP application with unit tests
+- [ ] Test « Market Upgraded » application with unit tests
+- [ ] Test « Sample Upgraded » application with unit tests
+- [ ] Test « User Upgraded » application with unit tests
+- [ ] Test social features with unit tests
+- [ ] Test gamification features with unit tests
+- [ ] Overall testing
+
+### Frontend
+
+- [ ] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
+
+- [ ] Test MVP application with unit tests
+- [ ] Improve MVP application based on Google Lighthouse audits
+- [ ] MVP application user test
+
+- [ ] Test « Market Upgraded » application with unit tests
+- [ ] Improve « Market Upgraded » application based on Google Lighthouse audits
+- [ ] « Market Upgraded » application user test
+
+- [ ] Test « Sample Upgraded » application with unit tests
+- [ ] Improve « Sample Upgraded » application based on Google Lighthouse audits
+- [ ] « Sample Upgraded » application user test
+
+- [ ] Test « User Upgraded » application with unit tests
+- [ ] Improve « User Upgraded » application based on Google Lighthouse audits
+- [ ] « User Upgraded » application user test
+
+- [ ] Test social features with unit tests
+- [ ] Improve social features based on Google Lighthouse audits
+- [ ] social features user test
+
+- [ ] Test gamification features with unit tests
+- [ ] Improve gamification features based on Google Lighthouse audits
+- [ ] gamification features user test
+
+- [ ] Overall testing
+- [ ] Overall Google Lighthouse audits
