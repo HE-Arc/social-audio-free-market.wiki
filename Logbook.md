@@ -2,7 +2,7 @@
 
 ## 26.03.2020
 
-* Researches on application testing
+* Researches on [application testing](https://github.com/HE-Arc/social-audio-free-market/wiki/Technologies)
 
 ## 25.03.2020
 
