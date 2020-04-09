@@ -6,6 +6,7 @@
 * Updated Technologies
 * Updated Milestones definitions
 * Tasks list organised by milestones
+* References added in the « To Like or Not to Like ? » wiki page
 
 ## 08.04.2020
 
