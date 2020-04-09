@@ -55,7 +55,7 @@
 - [ ] Define how to grant points to users (upload sample, use fork, users feedback, etc)
 - [ ] Add the participation score in the samples searches (better visibility based on the participation score)
 
-## End
+## Final
 
 - [ ] Browsers testing
 - [ ] Bug fixes/issues
