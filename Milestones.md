@@ -4,7 +4,7 @@
 
 * **Layout** : all the page sections are displayed, but some may be empty or contain fake data.
 * **Upgrade** : improvement of an existing feature or development of a layout empty section.
-* **Testing* (in planning)** : a testing task is related to a milestone and regroups all the different tests.
+* **Testing (in planning)** : a testing task is related to a milestone and regroups all the different tests.
 
 ## MVP (Minimum Viable Product)
 
