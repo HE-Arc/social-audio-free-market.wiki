@@ -7,6 +7,8 @@
 * Updated Milestones definitions
 * Tasks list organised by milestones
 * References added in the « To Like or Not to Like ? » wiki page
+* Added planning image
+* Updated wiki home page
 
 ## 08.04.2020
 
