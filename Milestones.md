@@ -28,7 +28,7 @@ This version of the application includes the social actions, which are the sampl
 
 ## Gamification
 
-This version of the application includes the gamification ; each user has a participation score, which is displayed on its profile page and is taken into account in the search results.
+This version of the application includes the gamification feature ; each user has a participation score, which is displayed on its profile page and is taken into account in the search results.
 
 ## End
 
