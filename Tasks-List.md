@@ -1,14 +1,22 @@
 # Tasks List
 
-## Market
+## MVP
 
+- [ ] Sample database model
 - [ ] Quick search (form)
 - [ ] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
-- [ ] Advanced search (form)
-- [ ] Advanced search (database request with specific parameters + order by)
 - [ ] Display search results
 - [ ] On place listening (one audio player per sample ; not a unique audio player for the whole app)
 - [ ] Download sample
+- [ ] Sample detailed page layout
+- [ ] User database model
+- [ ] User profile page layout
+
+## Market Upgrade
+
+- [ ] Quick search improved
+- [ ] Advanced search (form)
+- [ ] Advanced search (database request with specific parameters + order by)
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
 - [ ] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
 - [ ] Detailed sample page : on place listening
@@ -16,9 +24,8 @@
 - [ ] Detailed sample page : fork section
 - [ ] Detailed sample page : comments section
 
-## Sample
+## Sample Upgrade
 
-- [ ] Sample database model
 - [ ] Upload sample form (file drag & drop, name, description, tags)
 - [ ] Automatically deduce uploaded sample duration
 - [ ] Automatically deduce uploaded sample tone
@@ -29,9 +36,8 @@
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
 
-## User
+## User Upgrade
 
-- [ ] User database model
 - [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
 - [ ] Display user samples
 
@@ -48,6 +54,13 @@
 - [ ] Participation score display (to define, maybe a league system)
 - [ ] Define how to grant points to users (upload sample, use fork, users feedback, etc)
 - [ ] Add the participation score in the samples searches (better visibility based on the participation score)
+
+## End
+
+- [ ] Browsers testing
+- [ ] Bug fixes/issues
+- [ ] Code review
+- [ ] Deployment
 
 ## Testing
 
@@ -88,4 +101,4 @@
 
 ## Deploy
 
-- [ ] Setup automatic deployment (TODO)
+- [ ] Setup CD
