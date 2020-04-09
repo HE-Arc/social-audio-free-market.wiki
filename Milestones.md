@@ -30,6 +30,6 @@ This version of the application includes the social actions, which are the sampl
 
 This version of the application includes the gamification feature ; each user has a participation score, which is displayed on its profile page and is taken into account in the search results.
 
-## End
+# End
 
 This final version of the application focuses on the correction of the known bugs and issues, on the application deployment and on a general testing with the most used web browsers.
