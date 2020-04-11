@@ -16,7 +16,7 @@ The advantage of Nuxt.js is that the SEO is improved « due to the fact that ful
 
 ### Backend
 
-* CI : Github actions Django module ; it basically installs the dependencies - from requirements.txt - and then runs all the available tests. Based on [this tutorial](https://medium.com/@_gabiCavalcante/python-django-and-github-ci-cd-65f9eae7e6fa), a code analysis - linting - should be done before running the tests. [Here](https://github.com/HE-Arc/Technocrarc/blob/add-ci/.github/workflows/master.yml) is an example from another Django project.
+* CI : Github actions Django module ; it basically installs the dependencies - from requirements.txt - and then runs all the available tests. Based on [this tutorial](https://medium.com/@_gabiCavalcante/python-django-and-github-ci-cd-65f9eae7e6fa), a code analysis - linting - should be done before running the tests. [Here](https://github.com/HE-Arc/Technocrarc/blob/master/.github/workflows/master.yml) is an example from another Django project.
 * CD with [Capistrano](https://capistranorb.com/)
 * Unit & Regression Tests : test the new features with unit tests and make sure the previous features are not impacted with the [Testing in Django](https://docs.djangoproject.com/en/3.0/topics/testing/).
 
