@@ -18,6 +18,7 @@
 
 - [Blend](https://blend.io/)
 - [Kompoz](https://www.kompoz.com/music/home)
+- [Songtree](https://songtr.ee/welcome.php)
 
 ## Python audio properties detection
 
