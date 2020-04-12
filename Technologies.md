@@ -16,14 +16,15 @@ The advantage of Nuxt.js is that the SEO is improved « due to the fact that ful
 
 ### Backend
 
-* CI : Github actions Django module ; it basically installs the dependencies - from requirements.txt - and then runs all the available tests. Based on [this tutorial](https://medium.com/@_gabiCavalcante/python-django-and-github-ci-cd-65f9eae7e6fa), a code analysis - linting - should be done before running the tests. [Here](https://github.com/HE-Arc/Technocrarc/blob/master/.github/workflows/master.yml) is an example from another Django project.
-* CD with [Capistrano](https://capistranorb.com/)
+* CI/CD using Github actions : it basically installs the dependencies - from requirements.txt - and then runs all the available tests ; if they all pass, then the application can be deployed. Based on [this tutorial](https://medium.com/@_gabiCavalcante/python-django-and-github-ci-cd-65f9eae7e6fa), a code analysis - linting - should be done before running the tests. [Here](https://github.com/HE-Arc/Technocrarc/blob/master/.github/workflows/master.yml) is an example from another Django project.
 * Unit & Regression Tests : test the new features with unit tests and make sure the previous features are not impacted with the [Testing in Django](https://docs.djangoproject.com/en/3.0/topics/testing/).
 
 ### Frontend
 
-* CI with [Nuxt.js deployment commands](https://nuxtjs.org/guide/commands/) ; a list of commands to build the application and the assets, to start a production server and to generate the routes.
-* CD with [Capistrano](https://capistranorb.com/)
+* CI/CD using [Nuxt.js commands](https://nuxtjs.org/guide/commands/) :
+  * *npm run build* : it builds the application with webpack and minify the JS & CSS (for production) ; the build is located in the *dist* folder.
+  * Deploy the created *dist* folder to a static hosting like GitHub Pages or nginx (add a [deploy command](https://nuxtjs.org/faq/github-pages/) to the application scripts)
+  * *npm run start* ?
 * Unit & Regression Tests with [Nuxt.js development tools](https://nuxtjs.org/guide/development-tools/).
 * Application performances & good practices with [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/).
 * Simulate user navigation with [Cypress.io](https://www.cypress.io/) (can also do unit tests).
