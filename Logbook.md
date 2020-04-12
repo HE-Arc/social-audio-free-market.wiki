@@ -1,5 +1,11 @@
 # Logbook
 
+## 12.04.2020
+
+* Created Django project
+* Created Nuxt.js project
+* Added CI/CD for Django (*not working*)
+
 ## 11.04.2020
 
 * Added milestones in Issues
