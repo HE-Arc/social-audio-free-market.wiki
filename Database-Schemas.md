@@ -12,6 +12,22 @@
 | password hash | varchar | max=?     |
 | date_created  | date    | automatic |
 
+## UsersProfiles
+
+| Column          | Type    | Options                   |
+|-----------------|---------|---------------------------|
+| user_id         | int     |                           |
+| description     | text    | Rich text ; enables links |
+| profile_picture | blob    | good way ?                |
+| email_public    | boolean |                           |
+
+## UsersFollowings
+
+| Column            | Type | Options |
+|-------------------|------|---------|
+| user_id           | int  |         |
+| user_following_id | int  |         |
+
 ## Samples
 
 | Column                | Type     | Options    |
