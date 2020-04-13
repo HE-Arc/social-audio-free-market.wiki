@@ -1,4 +1,4 @@
-# API
+# API
 
 A route containing a * defines an authenticated route ; a user must be logged in to access it.
 
