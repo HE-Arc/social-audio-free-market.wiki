@@ -2,7 +2,7 @@
 
 [How to store files ?](https://dba.stackexchange.com/questions/2445/should-binary-files-be-stored-in-the-database)
 
-## Users
+## Users
 
 | Column        | Type    | Options   |
 |---------------|---------|-----------|
@@ -68,7 +68,7 @@
 | sample_id           | int      |           |
 | datetime_downloaded | datetime | automatic |
 
-SamplesForksFrom
+## SamplesForksFrom
 
 | Column         | Type | Options |
 |----------------|------|---------|
@@ -76,7 +76,7 @@ SamplesForksFrom
 | sample_id      | int  |         |
 | sample_from_id | int  |         |
 
-SamplesForksTo
+## SamplesForksTo
 
 | Column         | Type | Options |
 |----------------|------|---------|
