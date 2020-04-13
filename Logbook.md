@@ -4,6 +4,7 @@
 
 * Database schemas
 * API routes
+* Working CI for Django
 
 ## 12.04.2020
 
