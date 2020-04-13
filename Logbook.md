@@ -3,6 +3,7 @@
 ## 13.04.2020
 
 * Database schemas
+* API routes
 
 ## 12.04.2020
 
