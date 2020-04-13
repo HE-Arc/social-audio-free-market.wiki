@@ -10,6 +10,8 @@ A route containing a * defines an authenticated route ; a user must be logged in
 | /sample*  | PATCH  | Sample update form | Updates a sample.                                             |
 | /download | GET    | \<int:sample_id\>  | Returns the sample file associated to the ID (for download).  |
 | /user     | GET    | \<int:user_id\>    | Returns the user profile page associated to the ID.           |
+| /profile* | GET    |                    | Returns the upload user profile form.                         |
+| /profile* | PATCH  | User update form   | Updates a user profile                                        |
 | /upload*  | GET    |                    | Returns the upload sample form.                               |
 | /upload*  | POST   | Upload sample form | Uploads a sample file.                                        |
 | /login    | POST   | Login form         | User login                                                    |
