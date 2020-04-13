@@ -1,5 +1,9 @@
 # Logbook
 
+## 13.04.2020
+
+* Database schemas
+
 ## 12.04.2020
 
 * Created Django project
