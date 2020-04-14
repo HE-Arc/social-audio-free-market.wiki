@@ -3,6 +3,7 @@
 ## 14.04.2020
 
 * Updated database schemas
+* Database « Sample » model
 
 ## 13.04.2020
 
