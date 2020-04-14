@@ -4,13 +4,7 @@
 
 ## Users
 
-| Column        | Type    | Options   |
-|---------------|---------|-----------|
-| id            | int     |           |
-| email         | varchar | max=40    |
-| pseudo        | varchar | max=40    |
-| password hash | varchar | max=?     |
-| date_created  | date    | automatic |
+Uses *auth_user* table from Django.
 
 ## UsersProfiles
 
@@ -18,7 +12,7 @@
 |-----------------|---------|---------------------------|
 | user_id         | int     |                           |
 | description     | text    | Rich text ; enables links |
-| profile_picture | blob    | good way ?                |
+| profile_picture | varchar | FileField                 |
 | email_public    | boolean |                           |
 
 ## UsersFollowings
@@ -35,7 +29,7 @@
 | id                    | int      |            |
 | user_id               | int      |            |
 | name                  | varchar  | max=255    |
-| file                  | blob     | good way ? |
+| file                  | varchar  | FileField  |
 | datetime_uploaded     | datetime | automatic  |
 | duration              | float    | [s]        |
 | tempo                 | int      |            |
