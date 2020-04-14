@@ -2,6 +2,21 @@
 
 [How to store files ?](https://dba.stackexchange.com/questions/2445/should-binary-files-be-stored-in-the-database)
 
+## Samples
+
+| Column                | Type     | Options    |
+|-----------------------|----------|------------|
+| id                    | int      |            |
+| user_id               | int      |            |
+| name                  | varchar  | max=255    |
+| file                  | varchar  | FileField  |
+| datetime_uploaded     | datetime | automatic  |
+| duration              | float    | [s]        |
+| tempo                 | int      |            |
+| tone                  | enum     | [A-G]      |
+| min_maj               | enum     | [mM]       |
+| nb_dl_unauthenticated | int      |            |
+
 ## Users
 
 Uses *auth_user* table from Django.
@@ -21,21 +36,6 @@ Uses *auth_user* table from Django.
 |-------------------|------|---------|
 | user_id           | int  |         |
 | user_following_id | int  |         |
-
-## Samples
-
-| Column                | Type     | Options    |
-|-----------------------|----------|------------|
-| id                    | int      |            |
-| user_id               | int      |            |
-| name                  | varchar  | max=255    |
-| file                  | varchar  | FileField  |
-| datetime_uploaded     | datetime | automatic  |
-| duration              | float    | [s]        |
-| tempo                 | int      |            |
-| tone                  | enum     | [A-G]      |
-| min_maj               | enum     | [mM]       |
-| nb_dl_unauthenticated | int      |            |
 
 ## Likes
 
