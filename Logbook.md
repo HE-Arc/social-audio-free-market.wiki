@@ -1,5 +1,9 @@
 # Logbook
 
+## 14.04.2020
+
+* Updated database schemas
+
 ## 13.04.2020
 
 * Database schemas
