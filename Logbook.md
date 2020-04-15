@@ -1,5 +1,9 @@
 # Logbook
 
+## 15.04.2020
+
+* Added Nuxt.js unit testing and CI/CD updated
+
 ## 14.04.2020
 
 * Updated database schemas
