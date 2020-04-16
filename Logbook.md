@@ -1,5 +1,10 @@
 # Logbook
 
+## 16.04.2020
+
+* Updated Sample model
+* Started Sample model testing (+ fixtures for users and samples)
+
 ## 15.04.2020
 
 * Added Nuxt.js unit testing and CI/CD updated
@@ -7,7 +12,7 @@
 ## 14.04.2020
 
 * Updated database schemas
-* Database « Sample » model
+* Sample model
 
 ## 13.04.2020
 
