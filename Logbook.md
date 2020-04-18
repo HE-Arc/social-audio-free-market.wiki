@@ -1,5 +1,9 @@
 # Logbook
 
+## 18.04.2020
+
+* Updated Sample model testing
+
 ## 16.04.2020
 
 * Updated Sample model
