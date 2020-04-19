@@ -4,6 +4,7 @@
 
 * Updated Sample & Tag models relation
 * Sample tags are now in the quick search results
+* Started axios implementation to fetch data from the API
 
 ## 18.04.2020
 
