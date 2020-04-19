@@ -1,8 +1,14 @@
 # Logbook
 
+## 19.04.2020
+
+* Updated Sample & Tag models relation
+* Sample tags are now in the quick search results
+
 ## 18.04.2020
 
 * Updated Sample model testing
+* Tag model
 * Quick Search
 
 ## 16.04.2020
