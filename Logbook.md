@@ -1,5 +1,10 @@
 # Logbook
 
+## 20.04.2020
+
+* Basic Sample component
+* Started developing Quick Search (frontend)
+
 ## 19.04.2020
 
 * Updated Sample & Tag models relation
