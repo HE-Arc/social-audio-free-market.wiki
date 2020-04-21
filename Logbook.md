@@ -1,5 +1,9 @@
 # Logbook
 
+## 21.04.2020
+
+* Functional Quick Search (with results display)
+
 ## 20.04.2020
 
 * Basic Sample component
