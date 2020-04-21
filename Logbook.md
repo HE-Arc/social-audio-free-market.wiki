@@ -3,6 +3,7 @@
 ## 21.04.2020
 
 * Functional Quick Search (with results display)
+* Updated ESLint configuration file
 
 ## 20.04.2020
 
