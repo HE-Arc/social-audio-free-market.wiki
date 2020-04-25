@@ -1,5 +1,10 @@
 # Logbook
 
+## 24.04.2020
+
+* Download sample
+* Listen to sample
+
 ## 21.04.2020
 
 * Functional Quick Search (with results display)
