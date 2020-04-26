@@ -2,15 +2,15 @@
 
 ## MVP
 
-- [ ] Sample database model
-- [ ] Quick search (form)
+- [X] Sample database model
+- [X] Quick search (form)
 - [ ] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
-- [ ] Display search results
-- [ ] On place listening (one audio player per sample ; not a unique audio player for the whole app)
-- [ ] Download sample
-- [ ] Sample detailed page layout
-- [ ] User database model
-- [ ] User profile page layout
+- [X] Display search results
+- [X] On place listening (one audio player per sample ; not a unique audio player for the whole app)
+- [X] Download sample
+- [X] Sample detailed page layout
+- [X] User database model
+- [X] User profile page layout
 
 ## Market Upgrade
 
@@ -66,7 +66,7 @@
 
 ### Backend
 
-- [ ] Setup CI (Django Github actions)
+- [X] Setup CI (Django Github actions)
 - [ ] Test MVP application with unit tests
 - [ ] Test « Market Upgraded » application with unit tests
 - [ ] Test « Sample Upgraded » application with unit tests
@@ -77,7 +77,7 @@
 
 ### Frontend
 
-- [ ] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
+- [X] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
 - [ ] Test MVP application with unit tests
 - [ ] Improve MVP application based on Google Lighthouse audits
 - [ ] MVP application user test
