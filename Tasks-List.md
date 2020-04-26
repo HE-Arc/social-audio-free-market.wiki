@@ -14,7 +14,7 @@
 
 ## Market Upgrade
 
-- [ ] Quick search improved
+- [ ] Quick search improved (filtering ?)
 - [ ] Advanced search (form)
 - [ ] Advanced search (database request with specific parameters + order by)
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
