@@ -2,7 +2,7 @@
 
 ## 26.04.2020
 
-* 
+* User Profile page (very very basic)
 
 ## 25.04.2020
 
