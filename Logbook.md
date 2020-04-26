@@ -1,8 +1,13 @@
 # Logbook
 
+## 26.04.2020
+
+* 
+
 ## 25.04.2020
 
 * « To Decide » wiki page ; this page lists all the still unanswered questions related to the project
+* Sample page layout
 
 ## 24.04.2020
 
