@@ -6,6 +6,7 @@
 * QuickSearch component
 * QuickSearch results are now on a specific page
 * Samples attributes are now links to the QuickSearch
+* QuickSearch now in default layout
 
 ## 25.04.2020
 
