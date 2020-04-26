@@ -4,7 +4,8 @@
 
 * User Profile page (very very basic)
 * QuickSearch component
-* Search Results page
+* QuickSearch results are now on a specific page
+* Samples attributes are now links to the QuickSearch
 
 ## 25.04.2020
 
