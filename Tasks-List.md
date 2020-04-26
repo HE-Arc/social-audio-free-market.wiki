@@ -4,7 +4,7 @@
 
 - [X] Sample database model
 - [X] Quick search (form)
-- [ ] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
+- [X] Quick search (database request based on sample/author name, tag, duration, bpm, etc)
 - [X] Display search results
 - [X] On place listening (one audio player per sample ; not a unique audio player for the whole app)
 - [X] Download sample
