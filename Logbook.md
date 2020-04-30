@@ -5,6 +5,7 @@
 * Updated master.yml (Github actions)
 * Fixed « sample_file » test for Sample model
 * Unit testing for UserProfile model
+* Started unit testing for Nuxt.js application
 
 ## 27.04.2020 - 30.04.2020
 
