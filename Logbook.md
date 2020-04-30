@@ -1,8 +1,9 @@
 # Logbook
 
-## 27.04.2020
+## 27.04.2020 - 30.04.2020
 
-* Tried to deploy
+* Deploy tentatives
+* Server configuration
 
 ## 26.04.2020
 
