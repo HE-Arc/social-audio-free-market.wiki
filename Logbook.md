@@ -3,6 +3,7 @@
 ## 30.04.2020
 
 * Updated master.yml (Github actions)
+* Fixed « sample_file » test for Sample model
 
 ## 27.04.2020 - 30.04.2020
 
