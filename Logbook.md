@@ -4,6 +4,7 @@
 
 * Updated master.yml (Github actions)
 * Fixed « sample_file » test for Sample model
+* Unit testing for UserProfile model
 
 ## 27.04.2020 - 30.04.2020
 
