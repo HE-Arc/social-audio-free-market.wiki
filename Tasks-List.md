@@ -67,7 +67,7 @@
 ### Backend
 
 - [X] Setup CI (Django Github actions)
-- [ ] Test MVP application with unit tests
+- [X] Test MVP application with unit tests
 - [ ] Test « Market Upgraded » application with unit tests
 - [ ] Test « Sample Upgraded » application with unit tests
 - [ ] Test « User Upgraded » application with unit tests
