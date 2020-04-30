@@ -1,5 +1,9 @@
 # Logbook
 
+## 30.04.2020
+
+* Updated master.yml (Github actions)
+
 ## 27.04.2020 - 30.04.2020
 
 * Deploy tentatives
