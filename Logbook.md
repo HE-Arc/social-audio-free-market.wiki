@@ -1,5 +1,9 @@
 # Logbook
 
+## 01.05.2020 - 02.05.2020
+
+* Nuxt.js testing
+
 ## 30.04.2020
 
 * Updated master.yml (Github actions)
