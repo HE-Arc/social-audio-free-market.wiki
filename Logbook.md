@@ -1,6 +1,10 @@
 # Logbook
 
-## 01.05.2020 - 02.05.2020
+## 02.05.2020
+
+* Nginx server is now functional
+
+## 01.05.2020
 
 * Nuxt.js testing
 
