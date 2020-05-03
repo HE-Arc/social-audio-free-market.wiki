@@ -101,4 +101,4 @@
 
 ## Deploy
 
-- [ ] Setup CD
+- [X] Setup CD
