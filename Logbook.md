@@ -1,5 +1,9 @@
 # Logbook
 
+## 03.05.2020
+
+* Setup CD with Capistrano
+
 ## 02.05.2020
 
 * Nginx server is now functional
