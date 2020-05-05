@@ -1,5 +1,10 @@
 # Logbook
 
+## 05.05.2020
+
+* Updated Nuxt application (production) as SSR (Server Side Rendering)
+* Updated deploy.rb (Capistrano CD)
+
 ## 03.05.2020
 
 * Setup CD with Capistrano
