@@ -1,5 +1,14 @@
 # Logbook
 
+## 16.05.2020
+
+* 
+
+## 14.05.2020
+
+* Improvement of the default layout
+* Quick Search input now in dialog
+
 ## 05.05.2020
 
 * Updated Nuxt application (production) as SSR (Server Side Rendering)
