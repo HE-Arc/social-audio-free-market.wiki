@@ -2,7 +2,8 @@
 
 ## 16.05.2020
 
-* 
+* Quick Search unit test (backend)
+* Advanced Search (backend)
 
 ## 14.05.2020
 
