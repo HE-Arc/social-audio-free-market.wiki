@@ -1,5 +1,9 @@
 # Logbook
 
+## 17.05.2020
+
+* Advanced Search form (frontend)
+
 ## 16.05.2020
 
 * Quick Search unit test (backend)
