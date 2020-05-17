@@ -2,7 +2,7 @@
 
 ## 17.05.2020
 
-* Advanced Search form (frontend)
+* Advanced Search form inputs
 
 ## 16.05.2020
 
