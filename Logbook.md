@@ -4,6 +4,7 @@
 
 * Advanced Search request (frontend)
 * Advanced Search results
+* Advanced Search improvements
 
 ## 17.05.2020
 
