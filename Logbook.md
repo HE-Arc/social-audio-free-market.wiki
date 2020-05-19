@@ -1,5 +1,10 @@
 # Logbook
 
+## 19.05.2020
+
+* Advanced Search request (frontend)
+* Advanced Search results
+
 ## 17.05.2020
 
 * Advanced Search form inputs
