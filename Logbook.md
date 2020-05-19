@@ -5,6 +5,8 @@
 * Advanced Search request (frontend)
 * Advanced Search results
 * Advanced Search improvements
+* Advanced Search link in Quick Search
+* Quick Search in home page
 
 ## 17.05.2020
 
