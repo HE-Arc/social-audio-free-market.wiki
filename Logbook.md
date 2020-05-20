@@ -3,6 +3,7 @@
 ## 20.05.2020
 
 * Advanced Search unit testing
+* Advanced Search ordering by
 
 ## 19.05.2020
 
