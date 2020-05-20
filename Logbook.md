@@ -1,5 +1,9 @@
 # Logbook
 
+## 20.05.2020
+
+* Advanced Search unit testing
+
 ## 19.05.2020
 
 * Advanced Search request (frontend)
