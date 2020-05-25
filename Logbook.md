@@ -3,6 +3,7 @@
 ## 25.05.2020
 
 * Advanced Search is now a Vue component
+* Added Django extensions (for database reset)
 
 ## 20.05.2020
 
