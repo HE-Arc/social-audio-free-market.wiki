@@ -1,5 +1,9 @@
 # Logbook
 
+## 25.05.2020
+
+* Advanced Search is now a Vue component
+
 ## 20.05.2020
 
 * Advanced Search unit testing
