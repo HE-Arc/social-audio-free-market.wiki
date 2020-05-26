@@ -15,8 +15,8 @@
 ## Market Upgrade
 
 - [ ] Quick search improved (filtering ?)
-- [ ] Advanced search (form)
-- [ ] Advanced search (database request with specific parameters + order by)
+- [X] Advanced search (form)
+- [X] Advanced search (database request with specific parameters + order by)
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
 - [ ] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
 - [ ] Detailed sample page : on place listening
