@@ -1,5 +1,10 @@
 # Logbook
 
+## 26.05.2020
+
+* Added wavesurfer.js
+* Display sample audio wave form
+
 ## 25.05.2020
 
 * Advanced Search is now a Vue component
