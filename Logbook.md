@@ -3,6 +3,7 @@
 ## 27.05.2020
 
 * Fixed Django unit tests (updated Sample model)
+* Capistrano : added command to kill the current Nuxt process before starting the new one
 
 ## 26.05.2020
 
