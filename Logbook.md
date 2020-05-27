@@ -1,9 +1,16 @@
 # Logbook
 
+## 27.05.2020
+
+* Fixed Django unit tests (updated Sample model)
+
 ## 26.05.2020
 
 * Added wavesurfer.js
 * Display sample audio wave form
+* Sample component reviewed (now SampleCard)
+* Created SampleList component
+* Started fixing Django unit tests
 
 ## 25.05.2020
 
