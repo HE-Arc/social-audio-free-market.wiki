@@ -4,6 +4,7 @@
 
 * Fixed Django unit tests (updated Sample model)
 * Capistrano : added command to kill the current Nuxt process before starting the new one
+* Media directory accessible via environment variable in production
 
 ## 26.05.2020
 
