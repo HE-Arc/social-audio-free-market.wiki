@@ -11,6 +11,7 @@
 * Display sample audio wave form
 * Sample component reviewed (now SampleCard)
 * Created SampleList component
+* Sample repeat audio switch in footer
 * Started fixing Django unit tests
 
 ## 25.05.2020
