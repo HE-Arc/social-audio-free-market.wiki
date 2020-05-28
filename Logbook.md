@@ -1,10 +1,17 @@
 # Logbook
 
+## 28.05.2020
+
+* Finished WaveForm component
+* Fixed Advanced Search mode select values
+* Advanced Search state in Vuex Store
+
 ## 27.05.2020
 
 * Fixed Django unit tests (updated Sample model)
 * Capistrano : added command to kill the current Nuxt process before starting the new one
 * Media directory accessible via environment variable in production
+* Started WaveForm component
 
 ## 26.05.2020
 
