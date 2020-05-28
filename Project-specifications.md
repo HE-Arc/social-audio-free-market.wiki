@@ -57,3 +57,8 @@
 ### Gamification
 
 * Awards based on a user's score (better visibility, highlight, ...)
+
+## Other Ideas
+
+* Sample Board (with the app samples + local upload)
+* Play multiple samples at once (with (un)mute + automatic sync + create new samples with existing one directly from the app)
