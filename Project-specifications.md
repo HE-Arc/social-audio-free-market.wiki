@@ -61,4 +61,4 @@
 ## Other Ideas
 
 * Sample Board (with the app samples + local upload)
-* Play multiple samples at once (with (un)mute + automatic sync + create new samples with existing one directly from the app)
+* Play multiple samples at once (with (un)mute + automatic sync + create new samples with existing ones directly from the app)
