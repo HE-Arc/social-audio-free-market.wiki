@@ -1,10 +1,16 @@
 # Logbook
 
+## 29.05.2020
+
+* Obtain authentication token from frontend app
+
 ## 28.05.2020
 
 * Finished WaveForm component
 * Fixed Advanced Search mode select values
 * Advanced Search state in Vuex Store
+* Obtain authentication token route (/api/login)
+* Started login in frontend app
 
 ## 27.05.2020
 
