@@ -3,6 +3,7 @@
 ## 29.05.2020
 
 * Obtain authentication token from frontend app
+* Login & Logout
 
 ## 28.05.2020
 
