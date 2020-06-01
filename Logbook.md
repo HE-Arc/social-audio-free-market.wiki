@@ -5,6 +5,7 @@
 * Register (frontend)
 * Successful registration returns authentication token (backend)
 * Upload Sample (backend)
+* Automatically deduce sample duration
 
 ## 31.05.2020
 
