@@ -4,6 +4,7 @@
 
 * Register (frontend)
 * Successful registration returns authentication token (backend)
+* Upload Sample (backend)
 
 ## 31.05.2020
 
