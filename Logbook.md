@@ -3,6 +3,7 @@
 ## 01.06.2020
 
 * Register (frontend)
+* Successful registration returns authentication token (backend)
 
 ## 31.05.2020
 
