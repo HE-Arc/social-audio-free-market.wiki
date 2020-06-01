@@ -1,5 +1,14 @@
 # Logbook
 
+## 01.06.2020
+
+* Register (frontend)
+
+## 31.05.2020
+
+* Login validation (vuelidate)
+* Register (backend)
+
 ## 29.05.2020
 
 * Obtain authentication token from frontend app
