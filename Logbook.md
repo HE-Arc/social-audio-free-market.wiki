@@ -1,5 +1,9 @@
 # Logbook
 
+## 02.06.2020
+
+* Automatically deduce sample tempo
+
 ## 01.06.2020
 
 * Register (frontend)
