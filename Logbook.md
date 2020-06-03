@@ -4,6 +4,7 @@
 
 * Upload Sample form
 * Get or Create Tag model when uploading a sample
+* Research on audio file key and mode detection
 * librosa module instead of aubio for tempo deduction (librosa does not work with Python version > 3.6 ; using aubio in the end)
 * Checks authentication token at Nuxt init
 
