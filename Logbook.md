@@ -4,6 +4,7 @@
 
 * Automatically deduce sample tempo
 * Upload Sample form
+* Get or Create Tag model when uploading a sample
 
 ## 01.06.2020
 
