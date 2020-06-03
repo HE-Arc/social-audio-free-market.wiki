@@ -3,6 +3,7 @@
 ## 02.06.2020
 
 * Automatically deduce sample tempo
+* Upload Sample form
 
 ## 01.06.2020
 
