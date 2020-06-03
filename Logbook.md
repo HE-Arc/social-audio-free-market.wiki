@@ -5,7 +5,8 @@
 * Automatically deduce sample tempo
 * Upload Sample form
 * Get or Create Tag model when uploading a sample
-* librosa module instead of aubio for tempo deduction
+* librosa module instead of aubio for tempo deduction (librosa does not work with Python version > 3.6 ; using aubio in the end)
+* Checks authentication token at Nuxt init
 
 ## 01.06.2020
 
