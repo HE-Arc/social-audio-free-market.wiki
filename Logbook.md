@@ -5,6 +5,7 @@
 * Automatically deduce sample tempo
 * Upload Sample form
 * Get or Create Tag model when uploading a sample
+* librosa module instead of aubio for tempo deduction
 
 ## 01.06.2020
 
