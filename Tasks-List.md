@@ -26,10 +26,10 @@
 
 ## Sample Upgrade
 
-- [ ] Upload sample form (file drag & drop, name, description, tags)
-- [ ] Automatically deduce uploaded sample duration
+- [X] Upload sample form (file drag & drop, name, description, tags)
+- [X] Automatically deduce uploaded sample duration
 - [ ] Automatically deduce uploaded sample tone
-- [ ] Automatically deduce uploaded sample BPM
+- [X] Automatically deduce uploaded sample BPM
 - [ ] Fork database model
 - [ ] Fork : save user downloaded samples
 - [ ] Fork : ask user when uploading a sample (based on user downloaded samples)
