@@ -5,6 +5,7 @@
 * Password confirmation at registration
 * Unique email rule at registration
 * Username in nav
+* Sample key and mode can be defined by the user when uploading (it is really hard to automatically deduce these properties and not sure they are the most important properties for the users)
 
 ## 03.06.2020
 
