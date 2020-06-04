@@ -1,5 +1,11 @@
 # Logbook
 
+## 04.06.2020
+
+* Password confirmation at registration
+* Unique email rule at registration
+* Username in nav
+
 ## 03.06.2020
 
 * Upload Sample form
