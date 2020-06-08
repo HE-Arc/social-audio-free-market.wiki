@@ -1,5 +1,14 @@
 # Logbook
 
+## 08.06.2020
+
+* Sample upload unit testing (Django)
+* Django vulnerability fix
+
+## 05.06.2020
+
+* Authentication unit testing (Django)
+
 ## 04.06.2020
 
 * Password confirmation at registration
