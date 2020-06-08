@@ -4,6 +4,7 @@
 
 * Sample upload unit testing (Django)
 * Django vulnerability fix
+* Nuxt app routes testing
 
 ## 05.06.2020
 
