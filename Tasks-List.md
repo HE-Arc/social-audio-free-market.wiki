@@ -28,7 +28,7 @@
 
 - [X] Upload sample form (file drag & drop, name, description, tags)
 - [X] Automatically deduce uploaded sample duration
-- [ ] Automatically deduce uploaded sample tone
+- [ ] Automatically deduce uploaded sample tone (*in fact, really hard task*)
 - [X] Automatically deduce uploaded sample BPM
 - [ ] Fork database model
 - [ ] Fork : save user downloaded samples
@@ -78,7 +78,7 @@
 ### Frontend
 
 - [X] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
-- [ ] Test MVP application with unit tests
+- [X] Test MVP application with unit tests
 - [ ] Improve MVP application based on Google Lighthouse audits
 - [ ] MVP application user test
 - [ ] Test « Market Upgraded » application with unit tests
