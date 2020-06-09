@@ -1,11 +1,16 @@
 # Logbook
 
+## 09.06.2020
+
+* Frontend app structure and design
+* Per sample repeat action (not overall anymore)
+
 ## 08.06.2020
 
 * Sample upload unit testing (Django)
 * Django vulnerability fix
 * Nuxt app routes testing
-* Frontend design
+* Frontend app structure and design
 
 ## 05.06.2020
 
