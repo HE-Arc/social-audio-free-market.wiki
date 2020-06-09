@@ -4,6 +4,7 @@
 
 * Frontend app structure and design
 * Per sample repeat action (not overall anymore)
+* Stop all currently playing samples button
 
 ## 08.06.2020
 
