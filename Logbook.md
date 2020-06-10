@@ -1,5 +1,9 @@
 # Logbook
 
+## 10.06.2020
+
+* Sample page: user card
+
 ## 09.06.2020
 
 * Frontend app structure and design
