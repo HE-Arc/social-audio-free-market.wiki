@@ -1,5 +1,9 @@
 # Logbook
 
+## 11.06.2020
+
+* Sample page: information card
+
 ## 10.06.2020
 
 * Sample page: user card
