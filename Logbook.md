@@ -1,5 +1,9 @@
 # Logbook
 
+## 12.06.2020
+
+* Sample page : action buttons
+
 ## 11.06.2020
 
 * Sample page: information card
