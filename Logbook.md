@@ -3,6 +3,7 @@
 ## 12.06.2020
 
 * Sample page : action buttons
+* Sample page : publication date
 
 ## 11.06.2020
 
