@@ -18,15 +18,15 @@
 - [X] Advanced search (form)
 - [X] Advanced search (database request with specific parameters + order by)
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
-- [ ] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
-- [ ] Detailed sample page : on place listening
-- [ ] Detailed sample page : download
+- [*] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
+- [*] Detailed sample page : on place listening
+- [*] Detailed sample page : download
 - [ ] Detailed sample page : fork section
-- [ ] Detailed sample page : comments section
+- [*] Detailed sample page : comments section
 
 ## Sample Upgrade
 
-- [X] Upload sample form (file drag & drop, name, description, tags)
+- [X] Upload sample form (name, audio file, description, tags)
 - [X] Automatically deduce uploaded sample duration
 - [ ] Automatically deduce uploaded sample tone (*in fact, really hard task*)
 - [X] Automatically deduce uploaded sample BPM
