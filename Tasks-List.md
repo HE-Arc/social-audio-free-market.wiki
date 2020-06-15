@@ -18,11 +18,11 @@
 - [X] Advanced search (form)
 - [X] Advanced search (database request with specific parameters + order by)
 - [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
-- [*] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
-- [*] Detailed sample page : on place listening
-- [*] Detailed sample page : download
+- [X] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
+- [X] Detailed sample page : on place listening
+- [X] Detailed sample page : download
 - [ ] Detailed sample page : fork section
-- [*] Detailed sample page : comments section
+- [X] Detailed sample page : comments section
 
 ## Sample Upgrade
 
