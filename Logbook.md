@@ -1,5 +1,10 @@
 # Logbook
 
+## 15.06.2020
+
+* Sample model description
+* Sample description form field at upload
+
 ## 12.06.2020
 
 * Sample page : action buttons
