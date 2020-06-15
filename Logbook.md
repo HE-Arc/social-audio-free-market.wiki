@@ -4,6 +4,7 @@
 
 * Sample model description
 * Sample description form field at upload
+* Sample page: tags
 
 ## 12.06.2020
 
