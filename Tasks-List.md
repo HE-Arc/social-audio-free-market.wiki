@@ -17,7 +17,7 @@
 - [ ] Quick search improved (filtering ?)
 - [X] Advanced search (form)
 - [X] Advanced search (database request with specific parameters + order by)
-- [ ] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, likes, license)
+- [X] Detailed sample page : display sample information (name, bpm, tone, duration, date, tags, description, license)
 - [X] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
 - [X] Detailed sample page : on place listening
 - [X] Detailed sample page : download
