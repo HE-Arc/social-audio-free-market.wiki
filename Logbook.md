@@ -6,6 +6,9 @@
 * Sample description form field at upload
 * Sample page: tags
 * Sample page: fork section
+* Fork database models
+* Global Axios Authorization token header
+* Expose Content-Disposition header for Axios (sample download)
 
 ## 12.06.2020
 
