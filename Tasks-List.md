@@ -21,7 +21,7 @@
 - [X] Detailed sample page : display sample author information (name, profile picture, number of followers, link to author page)
 - [X] Detailed sample page : on place listening
 - [X] Detailed sample page : download
-- [ ] Detailed sample page : fork section
+- [X] Detailed sample page : fork section
 - [X] Detailed sample page : comments section
 
 ## Sample Upgrade
@@ -30,8 +30,8 @@
 - [X] Automatically deduce uploaded sample duration
 - [ ] Automatically deduce uploaded sample tone (*in fact, really hard task*)
 - [X] Automatically deduce uploaded sample BPM
-- [ ] Fork database model
-- [ ] Fork : save user downloaded samples
+- [X] Fork database model
+- [X] Fork : save user downloaded samples
 - [ ] Fork : ask user when uploading a sample (based on user downloaded samples)
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
