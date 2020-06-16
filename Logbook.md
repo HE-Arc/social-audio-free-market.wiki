@@ -5,6 +5,7 @@
 * Retrieve sample file name via the Content-Disposition header
 * Get Blob via Axios (responseType: 'blob')
 * UserSampleDownload model on authenticated download
+* Increment sample number of downloads
 
 ## 15.06.2020
 
