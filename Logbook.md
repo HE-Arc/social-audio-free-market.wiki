@@ -1,5 +1,11 @@
 # Logbook
 
+## 16.06.2020
+
+* Retrieve sample file name via the Content-Disposition header
+* Get Blob via Axios (responseType: 'blob')
+* UserSampleDownload model on authenticated download
+
 ## 15.06.2020
 
 * Sample model description
