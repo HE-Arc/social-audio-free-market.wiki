@@ -1,5 +1,10 @@
 # Logbook
 
+## 17.06.2020
+
+* Display the user downloaded samples in the sample upload form (for the fork from)
+* Create the SampleForkFrom models when uploading a new sample
+
 ## 16.06.2020
 
 * Retrieve sample file name via the Content-Disposition header
