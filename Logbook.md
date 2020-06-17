@@ -6,6 +6,7 @@
 * Get Blob via Axios (responseType: 'blob')
 * UserSampleDownload model on authenticated download
 * Increment sample number of downloads
+* Get user downloads (Django)
 
 ## 15.06.2020
 
