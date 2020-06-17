@@ -4,6 +4,7 @@
 
 * Display the user downloaded samples in the sample upload form (for the fork from)
 * Create the SampleForkFrom models when uploading a new sample
+* Retrieve SampleForkFrom/To models (Django)
 
 ## 16.06.2020
 
