@@ -32,7 +32,7 @@
 - [X] Automatically deduce uploaded sample BPM
 - [X] Fork database model
 - [X] Fork : save user downloaded samples
-- [ ] Fork : ask user when uploading a sample (based on user downloaded samples)
+- [X] Fork : ask user when uploading a sample (based on user downloaded samples)
 - [ ] Fork : sample created with
 - [ ] Fork : sample used by
 
