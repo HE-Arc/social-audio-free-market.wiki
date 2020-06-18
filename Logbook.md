@@ -3,6 +3,7 @@
 ## 18.06.2020
 
 * Fixed SampleForkFrom/To ListAPIViews (overridden get_queryset method)
+* Sample page: fork (pretty basic for now)
 
 ## 17.06.2020
 
