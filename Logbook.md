@@ -1,5 +1,9 @@
 # Logbook
 
+## 18.06.2020
+
+* Fixed SampleForkFrom/To ListAPIViews (overridden get_queryset method)
+
 ## 17.06.2020
 
 * Display the user downloaded samples in the sample upload form (for the fork from)
