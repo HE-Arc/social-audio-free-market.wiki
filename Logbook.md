@@ -4,6 +4,7 @@
 
 * Fixed SampleForkFrom/To ListAPIViews (overridden get_queryset method)
 * Sample page: fork (pretty basic for now)
+* SampleCard component review (flex)
 
 ## 17.06.2020
 
