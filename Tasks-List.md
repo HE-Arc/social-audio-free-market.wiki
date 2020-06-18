@@ -33,8 +33,8 @@
 - [X] Fork database model
 - [X] Fork : save user downloaded samples
 - [X] Fork : ask user when uploading a sample (based on user downloaded samples)
-- [ ] Fork : sample created with
-- [ ] Fork : sample used by
+- [X] Fork : sample created with
+- [X] Fork : sample used by
 
 ## User Upgrade
 
