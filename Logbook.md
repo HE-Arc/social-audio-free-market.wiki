@@ -5,6 +5,8 @@
 * BtnPlayPause component
 * BtnRepeat component
 * BtnDownload component
+* Updated SampleFork component
+* Updated downloaded samples (upload page)
 
 ## 18.06.2020
 
