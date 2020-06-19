@@ -1,5 +1,11 @@
 # Logbook
 
+## 19.06.2020
+
+* BtnPlayPause component
+* BtnRepeat component
+* BtnDownload component
+
 ## 18.06.2020
 
 * Fixed SampleForkFrom/To ListAPIViews (overridden get_queryset method)
