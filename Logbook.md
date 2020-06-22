@@ -1,5 +1,9 @@
 # Logbook
 
+## 22.06.2020
+
+* Sample Fork unit testing
+
 ## 19.06.2020
 
 * BtnPlayPause component
