@@ -3,6 +3,7 @@
 ## 22.06.2020
 
 * Sample Fork unit testing
+* Sample download unit testing
 
 ## 19.06.2020
 
