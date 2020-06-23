@@ -1,9 +1,16 @@
 # Logbook
 
+## 23.06.2020
+
+* No more validation in the Register View (now in the UserSerializer)
+* Login via username or email address
+* Password minimum length (8 characters)
+* Login/Register also returns the username in the JsonResponse
+
 ## 22.06.2020
 
 * Sample Fork unit testing
-* Sample download unit testing
+* Sample download unit testing (still a problem with the « download_sample_count » test)
 
 ## 19.06.2020
 
