@@ -6,6 +6,7 @@
 * Login via username or email address
 * Password minimum length (8 characters)
 * Login/Register also returns the username in the JsonResponse
+* User ID used instead of username for samples media folders
 * Django unit testing review (using the tempfile module to avoid problems in the media directory)
 
 ## 22.06.2020
