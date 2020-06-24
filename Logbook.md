@@ -5,6 +5,7 @@
 * Fixes sample default description when no description is provided at upload
 * TagsField component (code refactor)
 * Tag validation (Nuxt and Django)
+* Advanced Search state in Vuex Store (in progress)
 
 ## 23.06.2020
 
