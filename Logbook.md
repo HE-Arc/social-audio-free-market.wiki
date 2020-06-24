@@ -4,6 +4,7 @@
 
 * Fixes sample default description when no description is provided at upload
 * TagsField component (code refactor)
+* Tag validation (Nuxt and Django)
 
 ## 23.06.2020
 
