@@ -68,8 +68,8 @@
 
 - [X] Setup CI (Django Github actions)
 - [X] Test MVP application with unit tests
-- [ ] Test « Market Upgraded » application with unit tests
-- [ ] Test « Sample Upgraded » application with unit tests
+- [X] Test « Market Upgraded » application with unit tests
+- [X] Test « Sample Upgraded » application with unit tests
 - [ ] Test « User Upgraded » application with unit tests
 - [ ] Test social features with unit tests
 - [ ] Test gamification features with unit tests
@@ -80,7 +80,7 @@
 - [X] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
 - [X] Test MVP application with unit tests
 - [ ] Improve MVP application based on Google Lighthouse audits
-- [ ] MVP application user test
+- [X] MVP application user test
 - [ ] Test « Market Upgraded » application with unit tests
 - [ ] Improve « Market Upgraded » application based on Google Lighthouse audits
 - [ ] « Market Upgraded » application user test
