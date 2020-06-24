@@ -1,5 +1,9 @@
 # Logbook
 
+## 24.06.2020
+
+* Fixes sample default description when no description is provided at upload
+
 ## 23.06.2020
 
 * No more validation in the Register View (now in the UserSerializer)
