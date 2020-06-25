@@ -4,6 +4,9 @@
 
 * Advanced Search state in Vuex Store (completed)
 * Added min and max inputs for the duration and tempo range sliders (Advanced Search form)
+* Research on PWA with Nuxt
+* Vuetify Snackbar component instead of @nuxt/toast
+* Offline/Online detection
 
 ## 24.06.2020
 
