@@ -3,6 +3,7 @@
 ## 25.06.2020
 
 * Advanced Search state in Vuex Store (completed)
+* Added min and max inputs for the duration and tempo range sliders (Advanced Search form)
 
 ## 24.06.2020
 
