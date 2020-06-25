@@ -1,5 +1,9 @@
 # Logbook
 
+## 25.06.2020
+
+* Advanced Search state in Vuex Store (completed)
+
 ## 24.06.2020
 
 * Fixes sample default description when no description is provided at upload
