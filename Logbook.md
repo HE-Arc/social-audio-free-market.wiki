@@ -1,5 +1,10 @@
 # Logbook
 
+## 26.06.2020
+
+* PWA: audio file caching
+* dotenv npm module
+
 ## 25.06.2020
 
 * Advanced Search state in Vuex Store (completed)
