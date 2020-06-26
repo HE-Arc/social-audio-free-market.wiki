@@ -3,7 +3,7 @@
 ## 26.06.2020
 
 * PWA: audio file caching
-* dotenv npm module
+* User ID instead of username for profiles pages
 
 ## 25.06.2020
 
