@@ -4,6 +4,7 @@
 
 * PWA: audio file caching
 * User ID instead of username for profiles pages
+* UserProfile creation at registration
 
 ## 25.06.2020
 
