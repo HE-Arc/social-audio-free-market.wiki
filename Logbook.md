@@ -1,5 +1,9 @@
 # Logbook
 
+## 28.06.2020
+
+* UI and responsive fixes/improvements
+
 ## 26.06.2020
 
 * PWA: audio file caching
