@@ -1,5 +1,9 @@
 # Logbook
 
+## 29.06.2020
+
+* Login page instead of dialog
+
 ## 28.06.2020
 
 * UI and responsive fixes/improvements
