@@ -4,6 +4,7 @@
 
 * Login page instead of dialog
 * Store/Destroy user authentication information functions in plugin
+* UI and responsive fixes/improvements
 
 ## 28.06.2020
 
