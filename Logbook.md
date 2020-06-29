@@ -3,6 +3,7 @@
 ## 29.06.2020
 
 * Login page instead of dialog
+* Store/Destroy user authentication information functions in plugin
 
 ## 28.06.2020
 
