@@ -5,6 +5,7 @@
 * Login page instead of dialog
 * Store/Destroy user authentication information functions in plugin
 * UI and responsive fixes/improvements
+* Sample Views review (one route for CRUD ; action depends on the HTTP verb)
 
 ## 28.06.2020
 
