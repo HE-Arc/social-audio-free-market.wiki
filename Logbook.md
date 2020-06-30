@@ -1,5 +1,9 @@
 # Logbook
 
+## 30.06.2020
+
+* Sample View (GET and POST)
+
 ## 29.06.2020
 
 * Login page instead of dialog
