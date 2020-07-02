@@ -1,5 +1,9 @@
 # Logbook
 
+## 02.07.2020
+
+* Sample model unit testing review
+
 ## 01.07.2020
 
 * Sample View CRUD (patch, delete ; code refactoring for get and create)
