@@ -4,6 +4,7 @@
 
 * Sample model unit testing review
 * Nuxt: edit & delete Sample
+* Key & Mode Enum fix
 
 ## 01.07.2020
 
