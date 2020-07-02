@@ -1,5 +1,9 @@
 # Logbook
 
+## 01.07.2020
+
+* Sample View CRUD (patch, delete ; code refactoring for get and create)
+
 ## 30.06.2020
 
 * Sample View (GET and POST)
