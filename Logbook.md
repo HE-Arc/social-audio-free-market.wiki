@@ -3,6 +3,7 @@
 ## 01.07.2020
 
 * Sample View CRUD (patch, delete ; code refactoring for get and create)
+* Sample Fork Views review
 
 ## 30.06.2020
 
