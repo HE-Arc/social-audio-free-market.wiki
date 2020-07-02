@@ -3,6 +3,7 @@
 ## 02.07.2020
 
 * Sample model unit testing review
+* Nuxt: edit & delete Sample
 
 ## 01.07.2020
 
