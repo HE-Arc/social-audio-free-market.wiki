@@ -4,6 +4,7 @@
 
 * API: get user profile picture
 * Upgrade user profile page
+* User number of samples
 
 ## 02.07.2020
 
