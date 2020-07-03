@@ -1,5 +1,10 @@
 # Logbook
 
+## 03.07.2020
+
+* API: get user profile picture
+* Upgrade user profile page
+
 ## 02.07.2020
 
 * Sample model unit testing review
