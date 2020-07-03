@@ -5,6 +5,7 @@
 * API: get user profile picture
 * Upgrade user profile page
 * User number of samples (profile page + sample page)
+* Updated default profile picture
 
 ## 02.07.2020
 
