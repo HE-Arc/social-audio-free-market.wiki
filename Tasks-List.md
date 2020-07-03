@@ -38,8 +38,8 @@
 
 ## User Upgrade
 
-- [ ] Display user information (name, profile picture, description, links, number of followers, number of samples)
-- [ ] Display user samples
+- [X] Display user information (name, profile picture, description, number of followers, number of samples)
+- [X] Display user samples
 
 ## Social
 
