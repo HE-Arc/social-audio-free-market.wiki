@@ -3,6 +3,7 @@
 ## 05.07.2020
 
 * API: UserProfile patch
+* PWA: audio cache
 
 ## 03.07.2020
 
