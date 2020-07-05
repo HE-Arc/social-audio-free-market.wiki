@@ -1,5 +1,9 @@
 # Logbook
 
+## 05.07.2020
+
+* API: UserProfile patch
+
 ## 03.07.2020
 
 * API: get user profile picture
