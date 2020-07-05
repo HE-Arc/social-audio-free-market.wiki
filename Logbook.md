@@ -3,6 +3,8 @@
 ## 05.07.2020
 
 * API: UserProfile patch
+* Update user profile form
+* Remove old profile picture when uploading a new one
 * PWA: audio cache
 
 ## 03.07.2020
