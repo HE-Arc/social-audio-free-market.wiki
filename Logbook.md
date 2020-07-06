@@ -1,5 +1,9 @@
 # Logbook
 
+## 06.07.2020
+
+* API: update username, email and password
+
 ## 05.07.2020
 
 * API: UserProfile patch
