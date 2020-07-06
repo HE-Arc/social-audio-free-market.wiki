@@ -4,6 +4,7 @@
 
 * API: update username, email and password
 * Nuxt: update username, email and password forms
+* Capistrano: remove logs before pull
 
 ## 05.07.2020
 
