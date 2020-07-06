@@ -3,6 +3,7 @@
 ## 06.07.2020
 
 * API: update username, email and password
+* Nuxt: update username, email and password forms
 
 ## 05.07.2020
 
