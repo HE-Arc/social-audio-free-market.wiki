@@ -5,6 +5,8 @@
 * API: update username, email and password
 * Nuxt: update username, email and password forms
 * Capistrano: remove logs before pull
+* Axios: Authorization header onRequest
+* Vuelidate $touch before submitting forms
 
 ## 05.07.2020
 
