@@ -1,5 +1,9 @@
 # Logbook
 
+## 07.07.2020
+
+* DisplayError component to handle not existing/unauthorised pages (should make an error page and redirect)
+
 ## 06.07.2020
 
 * API: update username, email and password
