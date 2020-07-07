@@ -7,6 +7,8 @@
 * Nuxt: more form validations (Vuelidate)
 * Nuxt: samples pages renamed in sample
 * Nuxt: profiles pages renamed in profile
+* Nuxt: error page (layouts/error.vue)
+* Nuxt: error handling review (asyncData)
 
 ## 06.07.2020
 
