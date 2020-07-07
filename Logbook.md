@@ -9,6 +9,7 @@
 * Nuxt: profiles pages renamed in profile
 * Nuxt: error page (layouts/error.vue)
 * Nuxt: error handling review (asyncData)
+* Nuxt: title for each page (head property)
 
 ## 06.07.2020
 
