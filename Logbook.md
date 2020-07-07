@@ -2,7 +2,7 @@
 
 ## 07.07.2020
 
-* DisplayError component to handle not existing/unauthorised pages (should make an error page and redirect)
+* Nuxt: DisplayError component to handle not existing/unauthorised pages (should make an error page and redirect)
 * Nuxt: prevent another form submission when already submitted
 * Nuxt: more form validations (Vuelidate)
 * Nuxt: samples pages renamed in sample
