@@ -1,5 +1,12 @@
 # Logbook
 
+## 08.07.2020
+
+* API: send email for password reset
+* Nuxt: link to the reset password page from the login page
+* Nuxt: reset password page (request the email)
+* Nuxt: reset password page (change the password ; in progress)
+
 ## 07.07.2020
 
 * Nuxt: DisplayError component to handle not existing/unauthorised pages (should make an error page and redirect)
