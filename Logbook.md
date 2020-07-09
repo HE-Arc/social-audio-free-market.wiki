@@ -3,6 +3,7 @@
 ## 09.07.2020
 
 * Nuxt: reset password form
+* Started report
 
 ## 08.07.2020
 
