@@ -4,6 +4,7 @@
 
 * Nuxt: reset password form
 * Started report
+* API: fixed backslashes added at the end of tags
 
 ## 08.07.2020
 
