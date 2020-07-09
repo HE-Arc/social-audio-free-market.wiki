@@ -1,5 +1,9 @@
 # Logbook
 
+## 09.07.2020
+
+* Nuxt: reset password form
+
 ## 08.07.2020
 
 * API: send email for password reset
