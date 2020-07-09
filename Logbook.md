@@ -7,6 +7,7 @@
 * API: fixed backslashes added at the end of tags
 * Nuxt: fixed TagsField component for update sample page
 * API: fixed SampleForkTo View
+* Nuxt: Sample fork design little review
 
 ## 08.07.2020
 
