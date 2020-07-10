@@ -3,6 +3,7 @@
 ## 10.07.2020
 
 * Report redaction
+* Sample fork design fixes
 
 ## 09.07.2020
 
