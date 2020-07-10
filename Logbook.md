@@ -1,9 +1,13 @@
 # Logbook
 
+## 10.07.2020
+
+* Report redaction
+
 ## 09.07.2020
 
 * Nuxt: reset password form
-* Started report
+* Started report redaction
 * API: fixed backslashes added at the end of tags
 * Nuxt: fixed TagsField component for update sample page
 * API: fixed SampleForkTo View
