@@ -4,6 +4,7 @@
 
 * SampleFork component design reviewed
 * Application background set via SCSS variable
+* Patch sample (remove forks from)
 
 ## 10.07.2020
 
