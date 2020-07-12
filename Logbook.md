@@ -1,5 +1,10 @@
 # Logbook
 
+## 12.07.2020
+
+* SampleFork component design reviewed
+* Application background set via SCSS variable
+
 ## 10.07.2020
 
 * Report redaction
