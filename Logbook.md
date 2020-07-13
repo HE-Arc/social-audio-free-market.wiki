@@ -6,7 +6,7 @@
 * SearchSampleFork component
 * Can now search samples to add forks from the edit sample page
 * Updated SampleFork component at upload page
-* Fixes Django Sample forks test
+* Fixed Django Sample forks test
 
 ## 12.07.2020
 
