@@ -6,7 +6,13 @@
 * SearchSampleFork component
 * Can now search samples to add forks from the edit sample page
 * Updated SampleFork component at upload page
-* Fixed Django Sample forks test
+* Fixed Sample forks unit testing
+* Fixed Sample download unit testing
+* Global test user login function
+* User samples unit testing
+* User get email unit testing
+* Patch Sample unit testing
+* Delete Sample unit testing
 
 ## 12.07.2020
 
