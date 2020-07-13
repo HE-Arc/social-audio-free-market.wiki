@@ -1,5 +1,12 @@
 # Logbook
 
+## 13.07.2020
+
+* Report redaction
+* SearchSampleFork component
+* Can now search samples to add forks from the edit sample page
+* Updated SampleFork component at upload page
+
 ## 12.07.2020
 
 * SampleFork component design reviewed
