@@ -10,6 +10,7 @@
 * Profile picture download unit testing
 * Project restructuration
 * SonarCloud fixes
+* API: last uploaded Samples View
 
 ## 13.07.2020
 
