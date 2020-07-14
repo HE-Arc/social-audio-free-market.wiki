@@ -8,6 +8,8 @@
 * test.py review and refactor
 * Sample download unit testing
 * Profile picture download unit testing
+* Project restructuration
+* SonarCloud fixes
 
 ## 13.07.2020
 
