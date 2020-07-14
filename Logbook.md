@@ -1,5 +1,12 @@
 # Logbook
 
+## 14.07.2020
+
+* Patch User unit testing
+* Patch UserProfile unit testing
+* Added unauthorized route test after logout
+* test.py review and refactor
+
 ## 13.07.2020
 
 * Report redaction
