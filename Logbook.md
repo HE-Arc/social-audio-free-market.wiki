@@ -6,6 +6,8 @@
 * Patch UserProfile unit testing
 * Added unauthorized route test after logout
 * test.py review and refactor
+* Sample download unit testing
+* Profile picture download unit testing
 
 ## 13.07.2020
 
