@@ -3,6 +3,8 @@
 ## 15.07.2020
 
 * Nuxt: homepage review
+* Nuxt: footer
+* Nuxt: snackbar updated (toast)
 
 ## 14.07.2020
 
