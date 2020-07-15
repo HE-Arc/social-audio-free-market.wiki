@@ -2,6 +2,8 @@
 
 ## 15.07.2020
 
+* Nuxt: homepage review
+
 ## 14.07.2020
 
 * Patch User unit testing
