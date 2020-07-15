@@ -5,6 +5,7 @@
 * Nuxt: homepage review
 * Nuxt: footer
 * Nuxt: snackbar updated (toast)
+* Nuxt: font
 
 ## 14.07.2020
 
