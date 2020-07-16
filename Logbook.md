@@ -1,5 +1,11 @@
 # Logbook
 
+## 16.07.2020
+
+* API: (un)like Sample
+* API: user liked samples list
+* Nuxt: (un)like Sample (sample page)
+
 ## 15.07.2020
 
 * Nuxt: homepage review
