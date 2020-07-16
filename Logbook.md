@@ -5,6 +5,8 @@
 * API: (un)like Sample
 * API: user liked samples list
 * Nuxt: (un)like Sample (sample page)
+* Nuxt: liked samples page
+* Nuxt: BtnLike & BtnEdit components
 
 ## 15.07.2020
 
