@@ -1,5 +1,9 @@
 # Logbook
 
+## 17.07.2020
+
+* Report redaction
+
 ## 16.07.2020
 
 * API: (un)like Sample
@@ -7,6 +11,7 @@
 * Nuxt: (un)like Sample (sample page)
 * Nuxt: liked samples page
 * Nuxt: BtnLike & BtnEdit components
+* API: started SampleLike model unit testing
 
 ## 15.07.2020
 
