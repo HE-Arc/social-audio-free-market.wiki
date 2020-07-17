@@ -4,6 +4,7 @@
 
 * Report redaction
 * SampleLike model unit testing
+* Tried fixing some Django tests (working in local, not working in CI)
 
 ## 16.07.2020
 
