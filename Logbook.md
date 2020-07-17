@@ -3,6 +3,7 @@
 ## 17.07.2020
 
 * Report redaction
+* SampleLike model unit testing
 
 ## 16.07.2020
 
