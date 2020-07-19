@@ -1,5 +1,14 @@
 # Logbook
 
+## 19.07.2020
+
+* Report redaction
+* Fixed Axios on request authentication header after app reload
+
+## 18.07.2020
+
+* Report redaction
+
 ## 17.07.2020
 
 * Report redaction
