@@ -4,6 +4,7 @@
 
 * Report redaction
 * Changed application icon and favicon
+* NetworkFirst cache strategy for images
 
 ## 19.07.2020
 
