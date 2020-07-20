@@ -1,5 +1,10 @@
 # Logbook
 
+## 20.07.2020
+
+* Report redaction
+* Changed application icon and favicon
+
 ## 19.07.2020
 
 * Report redaction
