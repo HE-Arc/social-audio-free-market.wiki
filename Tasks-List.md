@@ -43,8 +43,8 @@
 
 ## Social
 
-- [ ] Likes database model
-- [ ] Like a sample
+- [X] Likes database model
+- [X] Like a sample
 - [ ] Comments database model
 - [ ] Comment a sample
 
@@ -70,7 +70,7 @@
 - [X] Test MVP application with unit tests
 - [X] Test « Market Upgraded » application with unit tests
 - [X] Test « Sample Upgraded » application with unit tests
-- [ ] Test « User Upgraded » application with unit tests
+- [X] Test « User Upgraded » application with unit tests
 - [ ] Test social features with unit tests
 - [ ] Test gamification features with unit tests
 - [ ] Overall testing
