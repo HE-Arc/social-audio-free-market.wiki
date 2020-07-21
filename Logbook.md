@@ -4,6 +4,7 @@
 
 * Report redaction
 * Fixed sample like fetch when user is not authenticated
+* Refreshes the current page after logout (to avoid unauthorised pages)
 
 ## 20.07.2020
 
