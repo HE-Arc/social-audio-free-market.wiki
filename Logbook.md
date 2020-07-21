@@ -9,6 +9,7 @@
 * Round application icon
 * Cache icons and fonts
 * Fixed play/pause button icon on repeat
+* Responsive fixes
 
 ## 20.07.2020
 
