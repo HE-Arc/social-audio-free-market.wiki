@@ -7,6 +7,8 @@
 * Refreshes the current page after logout (to avoid unauthorised pages)
 * Settings page refreshes when the profile picture is updated
 * Round application icon
+* Cache icons and fonts
+* Fixed play/pause button icon on repeat
 
 ## 20.07.2020
 
