@@ -1,5 +1,10 @@
 # Logbook
 
+## 21.07.2020
+
+* Report redaction
+* Fixed sample like fetch when user is not authenticated
+
 ## 20.07.2020
 
 * Report redaction
