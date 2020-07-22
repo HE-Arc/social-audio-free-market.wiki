@@ -4,6 +4,7 @@
 
 * Report redaction
 * Audiofile module to read all audio files (not only wav)
+* Fixed forks regex escape
 
 ## 21.07.2020
 
