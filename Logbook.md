@@ -1,5 +1,10 @@
 # Logbook
 
+## 22.07.2020
+
+* Report redaction
+* Audiofile module to read all audio files (not only wav)
+
 ## 21.07.2020
 
 * Report redaction
