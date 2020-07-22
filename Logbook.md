@@ -3,8 +3,11 @@
 ## 22.07.2020
 
 * Report redaction
-* Audiofile module to read all audio files (not only wav)
-* Fixed forks regex escape
+* API: Audiofile module to read all audio files (not only wav)
+* API: Fixed forks regex escape
+* Nuxt: minor fixes
+* Nuxt: commas are translated into dots in the QuickSearch
+* Nuxt: components structure reviewed
 
 ## 21.07.2020
 
