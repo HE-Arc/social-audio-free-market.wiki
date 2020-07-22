@@ -8,6 +8,7 @@
 * Nuxt: minor fixes
 * Nuxt: commas are translated into dots in the QuickSearch
 * Nuxt: components structure reviewed
+* Production: SMTP configuration (using MailGun service)
 
 ## 21.07.2020
 
