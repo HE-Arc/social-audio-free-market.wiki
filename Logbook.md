@@ -3,7 +3,8 @@
 ## 23.07.2020
 
 * Report redaction
-* Nuxt tests reviewed
+* Nuxt: tests reviewed
+* Nuxt: improvements based on Lighthouse report
 
 ## 22.07.2020
 
