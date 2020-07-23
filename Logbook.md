@@ -1,5 +1,10 @@
 # Logbook
 
+## 23.07.2020
+
+* Report redaction
+* Nuxt tests reviewed
+
 ## 22.07.2020
 
 * Report redaction
