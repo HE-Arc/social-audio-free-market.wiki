@@ -6,6 +6,7 @@
 * Nuxt: tests reviewed
 * Nuxt: improvements based on Lighthouse report
 * Whole project code review
+* PWA: cache Google fonts
 
 ## 22.07.2020
 
