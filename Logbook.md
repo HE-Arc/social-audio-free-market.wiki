@@ -7,6 +7,7 @@
 * Nuxt: improvements based on Lighthouse report
 * Whole project code review
 * PWA: cache Google fonts
+* API: sample filename modification at upload and download
 
 ## 22.07.2020
 
