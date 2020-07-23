@@ -5,6 +5,7 @@
 * Report redaction
 * Nuxt: tests reviewed
 * Nuxt: improvements based on Lighthouse report
+* Whole project code review
 
 ## 22.07.2020
 
