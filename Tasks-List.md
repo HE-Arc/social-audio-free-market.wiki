@@ -57,10 +57,10 @@
 
 ## Final
 
-- [ ] Browsers testing
-- [ ] Bug fixes/issues
-- [ ] Code review
-- [ ] Deployment
+- [X] Browsers testing
+- [X] Bug fixes/issues
+- [X] Code review
+- [X] Deployment
 
 ## Testing
 
@@ -73,31 +73,25 @@
 - [X] Test « User Upgraded » application with unit tests
 - [ ] Test social features with unit tests
 - [ ] Test gamification features with unit tests
-- [ ] Overall testing
+- [X] Overall testing
 
 ### Frontend
 
 - [X] Setup CI ([Nuxt.js commands](https://nuxtjs.org/guide/commands/))
 - [X] Test MVP application with unit tests
-- [ ] Improve MVP application based on Google Lighthouse audits
 - [X] MVP application user test
-- [ ] Test « Market Upgraded » application with unit tests
-- [ ] Improve « Market Upgraded » application based on Google Lighthouse audits
-- [ ] « Market Upgraded » application user test
-- [ ] Test « Sample Upgraded » application with unit tests
-- [ ] Improve « Sample Upgraded » application based on Google Lighthouse audits
-- [ ] « Sample Upgraded » application user test
-- [ ] Test « User Upgraded » application with unit tests
-- [ ] Improve « User Upgraded » application based on Google Lighthouse audits
-- [ ] « User Upgraded » application user test
-- [ ] Test social features with unit tests
-- [ ] Improve social features based on Google Lighthouse audits
-- [ ] Social features user test
+- [X] Test « Market Upgraded » application with unit tests
+- [X] « Market Upgraded » application user test
+- [X] Test « Sample Upgraded » application with unit tests
+- [X] « Sample Upgraded » application user test
+- [X] Test « User Upgraded » application with unit tests
+- [X] « User Upgraded » application user test
+- [X] Test social features with unit tests
+- [X] Social features user test
 - [ ] Test gamification features with unit tests
-- [ ] Improve gamification features based on Google Lighthouse audits
 - [ ] Gamification features user test
-- [ ] Overall testing
-- [ ] Overall Google Lighthouse audits
+- [X] Overall testing
+- [X] Google Lighthouse audits
 
 ## Deploy
 
