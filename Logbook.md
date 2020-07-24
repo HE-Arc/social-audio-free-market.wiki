@@ -5,6 +5,7 @@
 * Report review
 * Project Tag on Github to mark the end of the Bachelor project
 * Project delivery
+* Wiki review and structure reorganisation
 
 ## 23.07.2020
 
