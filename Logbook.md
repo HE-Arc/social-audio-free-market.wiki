@@ -1,5 +1,11 @@
 # Logbook
 
+## 24.07.2020
+
+* Report review
+* Project Tag on Github to mark the end of the Bachelor project
+* Project delivery
+
 ## 23.07.2020
 
 * Report redaction
